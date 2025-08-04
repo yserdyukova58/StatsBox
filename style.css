@@ -1,0 +1,16 @@
+body {
+  font-family: sans-serif;
+  background: #fff;
+}
+.stats {
+  display: flex;
+  justify-content: space-around;
+  padding: 2rem;
+  text-align: center;
+}
+.stats div {
+  background: #f0f0f0;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 25%;
+}
